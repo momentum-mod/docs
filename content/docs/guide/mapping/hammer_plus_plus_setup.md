@@ -35,11 +35,12 @@ In order for Hammer++ to load content from the various games that Momentum Mod m
 ```
 "mountcfg"
 {
-    "cstrike"	"C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Source\cstrike"
-    "tf"	"C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf"
-    "portal"	"C:\Program Files (x86)\Steam\steamapps\common\Portal\portal"
-    "portal2"	"C:\Program Files (x86)\Steam\steamapps\common\Portal 2\portal2"
-    "momentum"	"C:\Program Files (x86)\Steam\steamapps\common\Momentum Mod Playtest\momentum"
+    "cstrike"   "C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Source\cstrike"
+    "tf"        "C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf"
+    "portal"    "C:\Program Files (x86)\Steam\steamapps\common\Portal\portal"
+    "portal2"   "C:\Program Files (x86)\Steam\steamapps\common\Portal 2\portal2"
+    "momentum"  "C:\Program Files (x86)\Steam\steamapps\common\Momentum Mod Playtest\momentum"
+    "hammer"    "C:\Program Files (x86)\Steam\steamapps\common\Momentum Mod Playtest\hammer"
 }
 ```
 
